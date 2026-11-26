@@ -1,0 +1,81 @@
+PRINT EACH CHARACTER
+
+Question
+
+Write a program to print each character of a given string separately.
+
+Explanation
+
+A string is a sequence of characters. Each character in a string can be accessed using its index.
+
+The index of a string starts from 0. The first character is at index 0, the second character is at index 1, and so on.
+
+By using a loop, we can access and print each character of the string one by one.
+
+Logic
+
+1. Take a string as input.
+2. Find the length of the string.
+3. Start a loop from index 0.
+4. Continue the loop until the index is less than the length of the string.
+5. Access the character at the current index.
+6. Print the character.
+7. Increment the index and repeat until all characters are printed.
+
+Example
+
+Input: Java
+
+Output:
+
+J
+a
+v
+a
+
+Explanation of the Example
+
+The string Java contains four characters.
+
+The character at index 0 is J.
+
+The character at index 1 is a.
+
+The character at index 2 is v.
+
+The character at index 3 is a.
+
+Therefore, each character of the string is printed separately.
+
+Test Cases
+
+1. Input: Java
+   Output:
+   J
+   a
+   v
+   a
+
+2. Input: Hello
+   Output:
+   H
+   e
+   l
+   l
+   o
+
+3. Input: ABC
+   Output:
+   A
+   B
+   C
+
+4. Input: 123
+   Output:
+   1
+   2
+   3
+
+5. Input: A
+   Output:
+   A
