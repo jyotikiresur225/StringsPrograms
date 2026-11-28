@@ -1,0 +1,78 @@
+PRINT EACH CHARACTER WITHOUT CHAR AT METHOD
+
+Question
+
+Write a program to print each character of a given string separately without using the charAt method.
+
+Explanation
+
+A string is a sequence of characters stored in a particular order.
+
+Each character of a string can be accessed using its position in the character sequence.
+
+In Java, the toCharArray method converts a string into a character array. We can use a loop to access and print each character from the array without using the charAt method.
+
+Logic
+
+1. Take a string as input.
+2. Convert the string into a character array using the toCharArray method.
+3. Start a loop from the first index of the character array.
+4. Continue the loop until all characters are accessed.
+5. Print the character at the current index.
+6. Repeat the process until every character is printed.
+
+Example
+
+Input: Java
+
+The string is converted into a character array containing J, a, v and a.
+
+Output
+
+J
+a
+v
+a
+
+Explanation of the Example
+
+The string Java contains four characters.
+
+The toCharArray method converts the string into a character array.
+
+The loop accesses each character from the array and prints it separately.
+
+Therefore, all characters are printed without using the charAt method.
+
+Test Cases
+
+1. Input: Java
+   Output:
+   J
+   a
+   v
+   a
+
+2. Input: Hello
+   Output:
+   H
+   e
+   l
+   l
+   o
+
+3. Input: ABC
+   Output:
+   A
+   B
+   C
+
+4. Input: 123
+   Output:
+   1
+   2
+   3
+
+5. Input: A
+   Output:
+   A
