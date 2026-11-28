@@ -1,0 +1,70 @@
+COUNT OF VOWELS AND CONSONANTS
+
+Question
+
+Write a program to count the total number of vowels and consonants present in a given string.
+
+Explanation
+
+Vowels are the letters a, e, i, o and u.
+
+Consonants are the remaining alphabet letters other than vowels.
+
+A program can count vowels and consonants by checking each character of the string one by one.
+
+If a character is a vowel, the vowel count is increased by 1. If it is an alphabet letter but not a vowel, the consonant count is increased by 1.
+
+Spaces, digits and special characters are not counted as vowels or consonants.
+
+Logic
+
+1. Take a string as input.
+2. Initialize two variables named vowelCount and consonantCount to 0.
+3. Start a loop to access each character of the string.
+4. Convert the current character into lowercase.
+5. Check whether the character is an alphabet letter.
+6. If the character is a, e, i, o or u, increment vowelCount by 1.
+7. If the character is an alphabet letter but not a vowel, increment consonantCount by 1.
+8. Repeat the process until all characters are checked.
+9. Print the total number of vowels and consonants.
+
+Example
+
+Input: Education
+
+The vowels present are E, u, a, i and o.
+
+The consonants present are d, c and t.
+
+Total number of vowels = 5
+
+Total number of consonants = 3
+
+Therefore, the string Education contains 5 vowels and 3 consonants.
+
+Test Cases
+
+1. Input: Education
+   Output:
+   Vowels = 5
+   Consonants = 3
+
+2. Input: Hello
+   Output:
+   Vowels = 2
+   Consonants = 3
+
+3. Input: Java
+   Output:
+   Vowels = 2
+   Consonants = 2
+
+4. Input: AEIOU
+   Output:
+   Vowels = 5
+   Consonants = 0
+
+5. Input: SKY
+   Output:
+   Vowels = 0
+   Consonants = 3
