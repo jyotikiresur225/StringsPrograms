@@ -1,0 +1,35 @@
+LAST CHARACTER TO UPPERCASE AND REST TO LOWERCASE
+
+Question
+
+Write a Java program to convert the last character of a given string into uppercase and all the remaining characters into lowercase.
+
+Explanation
+
+In this program, the last character of the given string is converted into uppercase, while all the characters before it are converted into lowercase.
+
+The program accesses the last character using its index and applies case conversion to the characters.
+
+Logic
+
+1. Take a string as input.
+2. Check whether the string is empty.
+3. Find the last character of the string.
+4. Convert all characters except the last character into lowercase.
+5. Convert the last character into uppercase.
+6. Combine the converted characters to form the result.
+7. Print the final result.
+
+Example
+
+Input: javA
+
+Output: javA
+
+Test Cases
+
+1. javA -> javA
+2. HELLo -> hellO
+3. prograM -> prograM
+4. applE -> applE
+5. WELCOMe -> welcomE
