@@ -1,0 +1,49 @@
+LENGTH OF THE STRING WITHOUT USING LENGTH METHOD
+
+Question
+
+Write a program to find the length of a given string without using the length method.
+
+Explanation
+
+The length of a string is the total number of characters present in it, including letters, digits, spaces and special characters.
+
+In Java, the length method is commonly used to find the number of characters in a string.
+
+We can find the length without using the length method by converting the string into a character array and counting each character using a loop.
+
+Logic
+
+1. Take a string as input.
+2. Convert the string into a character array using the toCharArray method.
+3. Initialize a variable named count to 0.
+4. Use a loop to access each character in the character array.
+5. Increment count by 1 for every character.
+6. After the loop finishes, the value of count represents the length of the string.
+
+Example
+
+Input: Java
+
+The string contains the characters J, a, v and a.
+
+Total number of characters = 4
+
+Therefore, the length of the string Java is 4.
+
+Test Cases
+
+1. Input: Java
+   Output: 4
+
+2. Input: Hello
+   Output: 5
+
+3. Input: ABC
+   Output: 3
+
+4. Input: 12345
+   Output: 5
+
+5. Input: A
+   Output: 1
