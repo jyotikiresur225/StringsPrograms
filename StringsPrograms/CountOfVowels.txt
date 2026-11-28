@@ -1,0 +1,53 @@
+COUNT OF VOWELS
+
+Question
+
+Write a program to count the total number of vowels present in a given string.
+
+Explanation
+
+Vowels are the letters a, e, i, o and u.
+
+A program can count the vowels in a string by checking each character one by one.
+
+If a character is a vowel, the vowel count is increased by 1.
+
+The program can also handle uppercase vowels by converting each character into lowercase before checking.
+
+Logic
+
+1. Take a string as input.
+2. Initialize a variable named count to 0.
+3. Start a loop to access each character of the string.
+4. Convert the current character into lowercase.
+5. Check whether the character is a, e, i, o or u.
+6. If the character is a vowel, increment count by 1.
+7. Repeat the process until all characters are checked.
+8. Print the final vowel count.
+
+Example
+
+Input: Education
+
+The vowels present in the string are E, u, a, i and o.
+
+Total number of vowels = 5
+
+Therefore, the string Education contains 5 vowels.
+
+Test Cases
+
+1. Input: Education
+   Output: 5
+
+2. Input: Hello
+   Output: 2
+
+3. Input: Java
+   Output: 2
+
+4. Input: SKY
+   Output: 0
+
+5. Input: AEIOU
+   Output: 5
