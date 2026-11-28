@@ -1,0 +1,48 @@
+COUNT OF VOWELS, CONSONANTS AND SPECIAL CHARACTERS
+
+Question
+
+Write a Java program to count the total number of vowels, consonants and special characters present in a given string.
+
+Explanation
+
+Vowels are the letters a, e, i, o and u.
+Consonants are the remaining alphabet letters other than vowels.
+Special characters are characters that are neither alphabets nor digits nor whitespace.
+
+The program checks each character of the string one by one. If the character is a vowel, the vowel count is increased. If it is an alphabet letter but not a vowel, the consonant count is increased. If it is neither an alphabet, a digit nor whitespace, the special character count is increased.
+
+Logic
+
+1. Take a string as input.
+2. Initialize three variables named vowelCount, consonantCount and specialCharacterCount to 0.
+3. Start a loop to access each character of the string.
+4. Convert the current character into lowercase.
+5. Check whether the character is an alphabet letter.
+6. If it is a vowel (a, e, i, o or u), increment vowelCount by 1.
+7. If it is an alphabet letter but not a vowel, increment consonantCount by 1.
+8. If it is neither an alphabet, a digit nor whitespace, increment specialCharacterCount by 1.
+9. Repeat the process until all characters are checked.
+10. Print the total number of vowels, consonants and special characters.
+
+Example
+
+Input: Java@123!
+
+Vowels: a, a (2)
+Consonants: J, v (2)
+Special characters: @, ! (2)
+
+Digits: 1, 2, 3 (not counted)
+Output:
+Vowels: 2
+Consonants: 2
+Special Characters: 2
+
+Test Cases
+
+1. Java@123! -> Vowels: 2, Consonants: 2, Special Characters: 2
+2. Hello World! -> Vowels: 3, Consonants: 7, Special Characters: 1
+3. AEIOU@#$ -> Vowels: 5, Consonants: 0, Special Characters: 3
+4. Java123 -> Vowels: 2, Consonants: 2, Special Characters: 0
+5. A1B2@C3# -> Vowels: 1, Consonants: 2, Special Characters: 2
