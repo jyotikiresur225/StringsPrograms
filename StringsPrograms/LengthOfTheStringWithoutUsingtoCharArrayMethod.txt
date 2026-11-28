@@ -1,0 +1,51 @@
+LENGTH OF THE STRING WITHOUT USING TOCHARARRAY METHOD
+
+Question
+
+Write a program to find the length of a given string without using the length method and the toCharArray method.
+
+Explanation
+
+The length of a string is the total number of characters present in it, including letters, digits, spaces and special characters.
+
+We can find the length of a string without using the length method or the toCharArray method by converting the string into a character sequence using another approach.
+
+One common approach is to use the getBytes method to convert the string into a byte array and count the elements. However, this may not give the correct character count for all Unicode characters.
+
+For a beginner level program using ordinary English letters, we can use the indexOf method with a character that does not occur in the string, or use a loop with charAt. Since this program avoids toCharArray and length, the charAt method can be used to count characters until an exception occurs.
+
+Logic
+
+1. Take a string as input.
+2. Initialize a variable named count to 0.
+3. Use a loop to access characters of the string using charAt.
+4. Increase count for every character.
+5. Stop when the index is no longer valid.
+6. The final value of count is the length of the string.
+
+Example
+
+Input: Java
+
+The characters are J, a, v and a.
+
+Total number of characters = 4
+
+Therefore, the length of the string Java is 4.
+
+Test Cases
+
+1. Input: Java
+   Output: 4
+
+2. Input: Hello
+   Output: 5
+
+3. Input: ABC
+   Output: 3
+
+4. Input: 12345
+   Output: 5
+
+5. Input: A
+   Output: 1
