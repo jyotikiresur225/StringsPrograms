@@ -1,0 +1,35 @@
+FIRST CHARACTER TO UPPERCASE AND REST TO LOWERCASE
+
+Question
+
+Write a Java program to convert the first character of a given string into uppercase and all the remaining characters into lowercase.
+
+Explanation
+
+In this program, the first character of the string is converted into uppercase, while all the remaining characters are converted into lowercase.
+
+The program uses character conversion methods to change the case of individual characters. It checks the first character separately and then converts the remaining characters to lowercase.
+
+Logic
+
+1. Take a string as input.
+2. Check whether the string is empty.
+3. Convert the first character of the string into uppercase.
+4. Start a loop from the second character.
+5. Convert each remaining character into lowercase.
+6. Append the converted characters to a result string.
+7. Print the final result.
+
+Example
+
+Input: jAvA PrOgRaMmInG
+
+Output: Java programming
+
+Test Cases
+
+1. jAvA -> Java
+2. hELLO -> Hello
+3. pROGRAMMING -> Programming
+4. aPpLe -> Apple
+5. wELCOME -> Welcome
