@@ -1,0 +1,44 @@
+FREQUENCY IRRESPECTIVE OF CASE
+
+Question
+
+Write a Java program to find the frequency of each character in a given string, irrespective of uppercase and lowercase letters.
+
+Explanation
+
+Frequency refers to the number of times a character appears in a string.
+
+In this program, uppercase and lowercase versions of the same letter are treated as identical characters. For example, 'A' and 'a' are considered the same character.
+
+The program converts the string into a common case before counting the occurrences of each character. It then checks each character and counts how many times it appears in the string.
+
+Logic
+
+1. Take a string as input.
+2. Convert the entire string into lowercase so that uppercase and lowercase letters are treated equally.
+3. Start a loop to access each character of the string.
+4. Check whether the current character has already been counted.
+5. If it has not been counted, initialize a frequency counter to 0.
+6. Compare the current character with every character in the string.
+7. Increment the frequency counter whenever a matching character is found.
+8. Print the character and its frequency.
+9. Repeat the process until all characters are counted.
+
+Example
+
+Input: Java
+
+After converting to lowercase: java
+
+Output:
+j - 1
+a - 2
+v - 1
+
+Test Cases
+
+1. Java -> j: 1, a: 2, v: 1
+2. Hello -> h: 1, e: 1, l: 2, o: 1
+3. AaAa -> a: 4
+4. Programming -> p: 1, r: 2, o: 1, g: 2, a: 1, m: 2, i: 1, n: 1
+5. BANANA -> b: 1, a: 3, n: 2
