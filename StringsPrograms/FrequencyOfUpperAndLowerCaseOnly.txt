@@ -1,0 +1,47 @@
+FREQUENCY OF UPPERCASE AND LOWERCASE CHARACTERS ONLY
+
+Question
+
+Write a Java program to find the frequency of each uppercase and lowercase alphabet character present in a given string.
+
+Explanation
+
+Frequency refers to the number of times a particular character appears in a string.
+
+In this program, only uppercase and lowercase alphabet characters are considered. Digits, spaces and special characters are ignored.
+
+The program checks each character of the string and counts how many times it appears. Uppercase and lowercase letters are treated as different characters. For example, 'A' and 'a' have separate frequencies.
+
+Logic
+
+1. Take a string as input.
+2. Initialize a loop to access each character of the string.
+3. Check whether the current character is an uppercase or lowercase alphabet.
+4. Ignore the character if it is a digit, space or special character.
+5. Check whether the current alphabet character has already been counted.
+6. If it has not been counted, initialize a frequency counter to 0.
+7. Compare the current character with every character in the string.
+8. Count the occurrences of the matching character.
+9. Print the character and its frequency.
+10. Repeat the process until all alphabet characters are counted.
+
+Example
+
+Input: Java@123HELLO
+
+Output:
+J - 1
+a - 2
+v - 1
+H - 1
+E - 1
+L - 2
+O - 1
+
+Test Cases
+
+1. Java123 -> J: 1, a: 2, v: 1
+2. Hello@123 -> H: 1, e: 1, l: 2, o: 1
+3. AaBbCc -> A: 1, a: 1, B: 1, b: 1, C: 1, c: 1
+4. PROGRAMMING@123 -> P: 1, R: 2, O: 1, G: 2, A: 1, M: 2, I: 1, N: 1
+5. ABCabc!@# -> A: 1, B: 1, C: 1, a: 1, b: 1, c: 1
