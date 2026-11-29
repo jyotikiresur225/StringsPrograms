@@ -1,0 +1,46 @@
+FREQUENCY OF EACH CHARACTER
+
+Question
+
+Write a Java program to find the frequency of each character present in a given string.
+
+Explanation
+
+Frequency refers to the number of times a particular character appears in a string.
+
+In this program, each character of the string is checked and its total number of occurrences is counted. The program compares one character with every other character in the string to calculate its frequency.
+
+Each character is displayed only once along with its frequency.
+
+Logic
+
+1. Take a string as input.
+2. Initialize a loop to access each character of the string.
+3. Check whether the current character has already been counted.
+4. If it has not been counted, initialize a frequency counter to 0.
+5. Compare the current character with every character in the string.
+6. Whenever a matching character is found, increment the frequency counter by 1.
+7. Print the character and its frequency.
+8. Repeat the process until all characters are counted.
+
+Example
+
+Input: programming
+
+Output:
+p - 1
+r - 2
+o - 1
+g - 2
+a - 1
+m - 2
+i - 1
+n - 1
+
+Test Cases
+
+1. Java -> J: 1, a: 2, v: 1
+2. Hello -> H: 1, e: 1, l: 2, o: 1
+3. Apple -> A: 1, p: 2, l: 1, e: 1
+4. Banana -> B: 1, a: 3, n: 2
+5. Programming -> P: 1, r: 2, o: 1, g: 2, a: 1, m: 2, i: 1, n: 1
