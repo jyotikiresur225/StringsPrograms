@@ -1,0 +1,41 @@
+CHECK PALINDROME STRING
+
+Question
+
+Write a Java program to check whether a given string is a palindrome or not.
+
+Explanation
+
+A palindrome string is a string that reads the same forward and backward.
+
+For example, "madam", "level" and "malayalam" are palindrome strings because their characters remain the same when reversed.
+
+In this program, the original string is compared with its reversed string. If both strings are equal, the given string is a palindrome. Otherwise, it is not a palindrome.
+
+Logic
+
+1. Take a string as input.
+2. Initialize an empty string to store the reversed string.
+3. Start a loop from the last character of the original string.
+4. Access each character in reverse order.
+5. Append each character to the reversed string.
+6. Continue until all characters are added.
+7. Compare the original string with the reversed string.
+8. If both strings are equal, print that the string is a palindrome.
+9. Otherwise, print that the string is not a palindrome.
+
+Example
+
+Input: madam
+
+Reversed String: madam
+
+Output: madam is a Palindrome String.
+
+Test Cases
+
+1. madam -> Palindrome
+2. level -> Palindrome
+3. hello -> Not a Palindrome
+4. malayalam -> Palindrome
+5. java -> Not a Palindrome
