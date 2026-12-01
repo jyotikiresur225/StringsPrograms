@@ -1,0 +1,46 @@
+REVERSE GIVEN STRING
+
+Question
+
+Write a Java program to reverse a given string.
+
+Explanation
+
+Reversing a string means arranging its characters in the opposite order.
+
+In this program, the given string is reversed by reading its characters from the last position to the first position.
+
+For example, if the input is "Java", the reversed string will be "avaJ".
+
+Logic
+
+1. Take a string as input.
+2. Initialize an empty string to store the reversed string.
+3. Start a loop from the last index of the given string.
+4. Access each character using its index.
+5. Append each character to the reversed string.
+6. Decrease the index until the first character is reached.
+7. Print the reversed string.
+
+Example
+
+Input: Java Programming
+
+Output: gnimmargorP avaJ
+
+Test Cases
+
+1. Input: Java
+   Output: avaJ
+
+2. Input: Hello
+   Output: olleH
+
+3. Input: Programming
+   Output: gnimmargorP
+
+4. Input: 12345
+   Output: 54321
+
+5. Input: Good Morning
+   Output: gninroM dooG
