@@ -1,0 +1,49 @@
+REVERSE EACH WORD WITHOUT CHANGING POSITION
+
+Question
+
+Write a Java program to reverse each word in a given string without changing the position of the words.
+
+Explanation
+
+In this program, each word in the given string is reversed individually, while the original order of the words remains unchanged.
+
+For example:
+
+Input: Java is Easy
+
+Output: avaJ si ysaE
+
+Logic
+
+1. Take a string as input.
+2. Split the string into individual words.
+3. Traverse each word one by one.
+4. Reverse each word by reading its characters from the last position to the first position.
+5. Store the reversed word.
+6. Repeat the process for all words.
+7. Combine the reversed words in their original order.
+8. Print the final string.
+
+Example
+
+Input: Java Full Stack Developer
+
+Output: avaJ lluF kcatS repoleveD
+
+Test Cases
+
+1. Input: Java Programming
+   Output: avaJ gnimmargorP
+
+2. Input: Hello World
+   Output: olleH dlroW
+
+3. Input: I Love Java
+   Output: I evoL avaJ
+
+4. Input: Good Morning
+   Output: dooG gninroM
+
+5. Input: Java Full Stack Developer
+   Output: avaJ lluF kcatS repoleveD
