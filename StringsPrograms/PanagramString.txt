@@ -1,0 +1,47 @@
+PANAGRAM STRING
+
+Question
+
+Write a Java program to check whether a given string is a pangram or not.
+
+Explanation
+
+A pangram is a sentence that contains every letter of the English alphabet at least once, from A to Z.
+
+For example, "The quick brown fox jumps over the lazy dog" is a pangram because it contains all 26 letters of the English alphabet.
+
+In this program, the given string is checked to determine whether all 26 English alphabet letters are present. If every letter is found at least once, the string is a pangram. Otherwise, it is not a pangram.
+
+Logic
+
+1. Take a string as input.
+2. Convert the string into lowercase so that uppercase and lowercase letters are treated equally.
+3. Check each character in the string.
+4. Identify the English alphabet letters from 'a' to 'z'.
+5. Keep track of which alphabet letters are present in the string.
+6. Check whether all 26 letters have appeared at least once.
+7. If all letters are present, print that the string is a pangram.
+8. Otherwise, print that the string is not a pangram.
+
+Example
+
+Input: The quick brown fox jumps over the lazy dog
+
+Output: The given string is a Pangram.
+
+Test Cases
+
+1. Input: The quick brown fox jumps over the lazy dog
+   Output: Pangram
+
+2. Input: abcdefghijklmnopqrstuvwxyz
+   Output: Pangram
+
+3. Input: Hello World
+   Output: Not a Pangram
+
+4. Input: Pack my box with five dozen liquor jugs
+   Output: Pangram
+
+5. Input: Java programming is interesting
+   Output: Not a Pangram
