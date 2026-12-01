@@ -1,0 +1,44 @@
+PALINDROME WORDS IN A STRING
+
+Question
+
+Write a Java program to find and print all palindrome words present in a given string.
+
+Explanation
+
+A palindrome word is a word that reads the same forward and backward.
+
+For example, "madam", "level", "radar" and "mom" are palindrome words.
+
+In this program, the given string is divided into individual words. Each word is checked to determine whether it is a palindrome or not.
+
+The characters of each word are compared from the beginning and the end. If all corresponding characters match, the word is a palindrome. Otherwise, it is not a palindrome.
+
+Logic
+
+1. Take a string as input.
+2. Split the string into individual words using spaces.
+3. Start a loop to access each word.
+4. Initialize two positions: one at the beginning and another at the end of the word.
+5. Compare the characters at both positions.
+6. If the characters are equal, move the first position forward and the second position backward.
+7. Continue comparing until the positions meet or cross.
+8. If all characters match, print the word as a palindrome.
+9. If any characters do not match, the word is not a palindrome.
+10. Repeat the process for all words in the string.
+
+Example
+
+Input: madam is a good word and level is nice
+
+Palindrome Words:
+madam
+level
+
+Test Cases
+
+1. madam level radar -> madam, level, radar
+2. hello world mom -> mom
+3. Java programming -> No palindrome words
+4. mom dad son -> mom, dad
+5. malayalam is a language -> malayalam, a
