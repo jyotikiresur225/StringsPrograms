@@ -1,0 +1,44 @@
+COMPARE TWO STRINGS WITHOUT USING EQUALS METHOD
+
+Question
+
+Write a Java program to compare two strings without using the equals() method.
+
+Explanation
+
+The equals() method is commonly used in Java to compare the contents of two strings.
+
+In this program, two strings are compared character by character without using the equals() method.
+
+First, the lengths of both strings are checked. If their lengths are different, the strings are not equal. If their lengths are the same, each character at the corresponding index is compared.
+
+If all characters match, the strings are equal. If any character is different, the strings are not equal.
+
+Logic
+
+1. Take two strings as input.
+2. Find the length of both strings.
+3. Compare the lengths of the two strings.
+4. If the lengths are different, consider the strings as not equal.
+5. If the lengths are the same, initialize a variable to track whether the strings are equal.
+6. Use a loop to access each character of both strings.
+7. Compare the characters at the same index using the charAt() method.
+8. If any two characters are different, mark the strings as not equal and stop the comparison.
+9. If all corresponding characters match, consider the strings equal.
+10. Display the result.
+
+Example
+
+First String: Java
+
+Second String: Java
+
+Output: Both strings are equal.
+
+Test Cases
+
+1. Java, Java -> Both strings are equal
+2. Hello, World -> Both strings are not equal
+3. Apple, apple -> Both strings are not equal
+4. Programming, Programming -> Both strings are equal
+5. Java, Java8 -> Both strings are not equal
