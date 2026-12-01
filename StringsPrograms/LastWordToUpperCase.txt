@@ -1,0 +1,35 @@
+LAST WORD TO UPPERCASE
+
+Question
+
+Write a Java program to convert the last word of a given string into uppercase while keeping the remaining words unchanged.
+
+Explanation
+
+A string may contain multiple words separated by spaces. In this program, the last word of the given string is identified and converted into uppercase.
+
+The program finds the position of the last word by checking the spaces in the string. It then converts only the last word into uppercase using the toUpperCase() method. The remaining part of the string is kept unchanged.
+
+Logic
+
+1. Take a string as input.
+2. Find the position of the last space in the string.
+3. Extract the last word from the string.
+4. Convert the last word into uppercase using the toUpperCase() method.
+5. Keep the remaining part of the original string unchanged.
+6. Combine the unchanged part with the converted last word.
+7. Print the final result.
+
+Example
+
+Input: java programming language
+
+Output: java programming LANGUAGE
+
+Test Cases
+
+1. java programming -> java PROGRAMMING
+2. hello world -> hello WORLD
+3. good morning everyone -> good morning EVERYONE
+4. apple is sweet -> apple is SWEET
+5. welcome to java programming -> welcome to java PROGRAMMING
