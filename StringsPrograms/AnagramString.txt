@@ -1,0 +1,45 @@
+ANAGRAM STRING
+
+Question
+
+Write a Java program to check whether two given strings are anagrams or not.
+
+Explanation
+
+Two strings are called anagrams if they contain the same characters with the same frequency but in a different order.
+
+For example, "listen" and "silent" are anagrams because both strings contain the same characters with the same frequency.
+
+In this program, the characters of both strings are compared to check whether they contain the same characters. If both strings have exactly the same character frequencies, they are anagrams. Otherwise, they are not anagrams.
+
+Logic
+
+1. Take two strings as input.
+2. Check whether both strings have the same length.
+3. If their lengths are different, they cannot be anagrams.
+4. Convert both strings into character arrays.
+5. Sort both character arrays.
+6. Compare the sorted character arrays.
+7. If both arrays are equal, the strings are anagrams.
+8. Otherwise, the strings are not anagrams.
+9. Display the result.
+
+Example
+
+First String: listen
+
+Second String: silent
+
+Sorted First String: eilnst
+
+Sorted Second String: eilnst
+
+Output: The given strings are Anagrams.
+
+Test Cases
+
+1. listen, silent -> Anagram
+2. race, care -> Anagram
+3. heart, earth -> Anagram
+4. java, avaj -> Anagram
+5. hello, world -> Not an Anagram
