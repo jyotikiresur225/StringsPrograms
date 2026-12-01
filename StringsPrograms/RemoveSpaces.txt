@@ -1,0 +1,47 @@
+REMOVE SPACES
+
+Question
+
+Write a Java program to remove all spaces from a given string.
+
+Explanation
+
+Spaces are blank characters used to separate words in a string.
+
+In this program, all spaces present in the given string are removed, and the remaining characters are displayed as a single string.
+
+For example, if the input is "Java Programming", the output will be "JavaProgramming".
+
+Logic
+
+1. Take a string as input.
+2. Create an empty string to store the result.
+3. Traverse each character of the given string.
+4. Check whether the current character is a space.
+5. If the character is not a space, append it to the result string.
+6. If the character is a space, skip it.
+7. Repeat this process until all characters are checked.
+8. Print the resulting string without spaces.
+
+Example
+
+Input: Java Programming Language
+
+Output: JavaProgrammingLanguage
+
+Test Cases
+
+1. Input: Java Programming
+   Output: JavaProgramming
+
+2. Input: Hello World
+   Output: HelloWorld
+
+3. Input: Java Is Easy
+   Output: JavaIsEasy
+
+4. Input: Hello
+   Output: Hello
+
+5. Input: Java Full Stack Developer
+   Output: JavaFullStackDeveloper
