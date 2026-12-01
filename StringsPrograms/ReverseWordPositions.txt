@@ -1,0 +1,50 @@
+REVERSE WORD POSITIONS
+
+Question
+
+Write a Java program to reverse the positions of words in a given string without reversing the individual words.
+
+Explanation
+
+Reversing word positions means arranging the words in the opposite order while keeping the spelling of each word unchanged.
+
+In this program, the given string is divided into individual words. The words are then arranged from the last word to the first word.
+
+For example:
+
+Input: Java is Easy
+
+Output: Easy is Java
+
+Logic
+
+1. Take a string as input.
+2. Split the given string into individual words using spaces.
+3. Create an empty string to store the result.
+4. Start a loop from the last word in the array.
+5. Append each word to the result string.
+6. Continue the loop until the first word is reached.
+7. Print the resulting string with the word positions reversed.
+
+Example
+
+Input: Java Full Stack Developer
+
+Output: Developer Stack Full Java
+
+Test Cases
+
+1. Input: Java Programming
+   Output: Programming Java
+
+2. Input: Hello World
+   Output: World Hello
+
+3. Input: I Love Java
+   Output: Java Love I
+
+4. Input: Good Morning Everyone
+   Output: Everyone Morning Good
+
+5. Input: Java Full Stack Developer
+   Output: Developer Stack Full Java
