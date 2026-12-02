@@ -1,0 +1,74 @@
+STRING CLASS METHODS
+
+Question
+
+Write a Java program to demonstrate the hashCode(), toString(), and equals() methods of the String class.
+
+Explanation
+
+In Java, the String class provides several built-in methods to perform operations on strings.
+
+This program demonstrates three methods:
+
+1. hashCode() Method
+
+The hashCode() method returns an integer hash code value for a string. Two strings containing the same sequence of characters will have the same hash code, even if they are created using different objects.
+
+2. toString() Method
+
+The toString() method returns the string representation of an object. In the String class, it returns the actual string value.
+
+When we print a string object directly using System.out.println(), Java internally calls its toString() method.
+
+3. equals() Method
+
+The equals() method compares the actual contents of two strings. It returns true if both strings contain the same characters in the same order. Otherwise, it returns false.
+
+In this program, s1 is created using a string literal, whereas s2 is created using the new keyword. Both contain the same text "hello".
+
+Logic
+
+1. Create a string variable s1 and assign the value "hello".
+2. Create another string variable s2 using the new keyword with the same value "hello".
+3. Call the hashCode() method on both strings and print their hash code values.
+4. Compare both hash code values using the == operator.
+5. Call the hashCode() method directly on the string literal "hello".
+6. Print both string objects to demonstrate their string representation.
+7. Use the equals() method to compare the contents of s1 and s2.
+8. Print the comparison result.
+
+Example
+
+Output:
+
+-------hashCode() method-------
+99162322
+99162322
+true
+99162322
+
+---------- toString() method--------
+hello
+hello
+
+------equals() method----------
+true
+
+Test Cases
+
+1. String values: "hello" and "hello"
+   hashCode(): Same hash code
+   equals(): true
+
+2. String values: "Java" and "Java"
+   hashCode(): Same hash code
+   equals(): true
+
+3. String values: "Hello" and "hello"
+   equals(): false because equals() is case-sensitive.
+
+4. String values: "Programming" and "Programming"
+   equals(): true
+
+5. String values: "Java" and "Python"
+   equals(): false
