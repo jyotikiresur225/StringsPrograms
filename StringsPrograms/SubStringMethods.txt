@@ -1,0 +1,59 @@
+SUBSTRING METHODS
+
+Question
+
+Write a Java program to demonstrate the substring() methods in Java.
+
+Explanation
+
+The substring() method in Java is used to extract a portion of a string.
+
+Java provides two commonly used substring() methods:
+
+1. substring(int beginIndex)
+   This method returns a part of the string starting from the specified index up to the end of the string.
+
+2. substring(int beginIndex, int endIndex)
+   This method returns a part of the string starting from the specified beginIndex and ending before the specified endIndex.
+
+String indexing starts from 0. The beginIndex is included, but the endIndex is excluded.
+
+Logic
+
+1. Declare and initialize a string.
+2. Use the substring(beginIndex) method to extract characters from the specified starting index to the end.
+3. Use the substring(beginIndex, endIndex) method to extract characters between the specified indexes.
+4. Store the returned substrings in variables if required.
+5. Print the extracted substrings.
+
+Example
+
+String: Programming
+
+Using substring(3):
+Output: gramming
+
+Using substring(0, 7):
+Output: Program
+
+Test Cases
+
+1. String: Java
+   Method: substring(1)
+   Output: ava
+
+2. String: Programming
+   Method: substring(3)
+   Output: gramming
+
+3. String: HelloWorld
+   Method: substring(0, 5)
+   Output: Hello
+
+4. String: Developer
+   Method: substring(2, 6)
+   Output: velo
+
+5. String: Computer
+   Method: substring(3, 8)
+   Output: puter
