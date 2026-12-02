@@ -1,0 +1,43 @@
+STRING TO INTEGER
+
+Question
+
+Write a Java program to convert a numeric string into an integer.
+
+Explanation
+
+String to Integer conversion means converting a string containing numeric characters into an integer value.
+
+In Java, the Integer.parseInt() method can be used to convert a numeric string into an integer.
+
+For example, if the input is "1234", it is converted into the integer value 1234.
+
+Logic
+
+1. Take a numeric string as input.
+2. Use the Integer.parseInt() method to convert the string into an integer.
+3. Store the converted value in an integer variable.
+4. Print the integer value.
+
+Example
+
+Input: "1234"
+
+Output: 1234
+
+Test Cases
+
+1. Input: "123"
+   Output: 123
+
+2. Input: "4567"
+   Output: 4567
+
+3. Input: "0"
+   Output: 0
+
+4. Input: "-250"
+   Output: -250
+
+5. Input: "98765"
+   Output: 98765
