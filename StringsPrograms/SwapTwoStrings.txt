@@ -1,0 +1,56 @@
+SWAP TWO STRINGS
+
+Question
+
+Write a Java program to swap two strings without using a third variable.
+
+Explanation
+
+Swapping two strings means exchanging their values so that the first string gets the value of the second string and the second string gets the value of the first string.
+
+In this program, two strings are taken as input. Their values are exchanged without using a third variable.
+
+For example:
+
+Before Swapping:
+First String: Hello
+Second String: Java
+
+After Swapping:
+First String: Java
+Second String: Hello
+
+Logic
+
+1. Take two strings as input.
+2. Concatenate the first string with the second string and store the result in the first string.
+3. Extract the original first string from the combined string and assign it to the second string.
+4. Extract the original second string from the combined string and assign it to the first string.
+5. Print both strings after swapping.
+
+Example
+
+Input:
+First String: Hello
+Second String: Java
+
+Output:
+First String: Java
+Second String: Hello
+
+Test Cases
+
+1. Input: "Hello" and "Java"
+   Output: "Java" and "Hello"
+
+2. Input: "Apple" and "Mango"
+   Output: "Mango" and "Apple"
+
+3. Input: "Good" and "Morning"
+   Output: "Morning" and "Good"
+
+4. Input: "123" and "456"
+   Output: "456" and "123"
+
+5. Input: "A" and "B"
+   Output: "B" and "A"
