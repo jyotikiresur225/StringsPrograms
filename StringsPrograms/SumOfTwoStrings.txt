@@ -1,0 +1,47 @@
+SUM OF TWO STRINGS
+
+Question
+
+Write a Java program to find the sum of two numeric strings.
+
+Explanation
+
+In Java, two strings containing numeric values can be converted into numbers and added to obtain their sum.
+
+In this program, two numeric strings are taken as input. Their values are converted into integers, and the addition operation is performed. The final sum is displayed.
+
+For example, if the two input strings are "100" and "200", their sum is 300.
+
+Logic
+
+1. Take two numeric strings as input.
+2. Convert the first string into an integer.
+3. Convert the second string into an integer.
+4. Add both integer values.
+5. Store the result in a variable.
+6. Print the sum.
+
+Example
+
+Input:
+First String: "100"
+Second String: "200"
+
+Output: 300
+
+Test Cases
+
+1. Input: "10" and "20"
+   Output: 30
+
+2. Input: "100" and "200"
+   Output: 300
+
+3. Input: "5" and "15"
+   Output: 20
+
+4. Input: "0" and "50"
+   Output: 50
+
+5. Input: "-10" and "25"
+   Output: 15
