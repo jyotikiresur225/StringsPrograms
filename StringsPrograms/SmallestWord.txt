@@ -1,0 +1,48 @@
+SMALLEST WORD
+
+Question
+
+Write a Java program to find the smallest word present in a given string.
+
+Explanation
+
+The smallest word is the word that contains the minimum number of characters in a sentence.
+
+In this program, the given string is divided into individual words. Each word is checked based on its length, and the word with the minimum number of characters is identified.
+
+For example, if the input is "Java is a Programming Language", the smallest word is "a" because it contains only one character.
+
+Logic
+
+1. Take a string as input.
+2. Split the given string into individual words using spaces.
+3. Assume the first word is the smallest word.
+4. Traverse through the remaining words one by one.
+5. Compare the length of each word with the length of the current smallest word.
+6. If the current word has fewer characters, update the smallest word.
+7. Repeat the process until all words are checked.
+8. Print the smallest word.
+
+Example
+
+Input: Java is a Programming Language
+
+Output: a
+
+Test Cases
+
+1. Input: Java Programming
+   Output: Java
+
+2. Input: I Love Programming
+   Output: I
+
+3. Input: Hello World
+   Output: Hello
+
+4. Input: Java is Easy to Learn
+   Output: is
+
+5. Input: We are Learning Java
+   Output: We
+
