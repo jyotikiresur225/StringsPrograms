@@ -1,0 +1,43 @@
+TO UPPER CASE
+
+Question
+
+Write a Java program to convert a given string into uppercase.
+
+Explanation
+
+The toUpperCase() method in Java is used to convert all lowercase letters in a string into uppercase letters.
+
+In this program, the given string is converted into uppercase using the toUpperCase() method. The converted string is then displayed as output.
+
+For example, if the input is "java programming", the output will be "JAVA PROGRAMMING".
+
+Logic
+
+1. Declare and initialize a string.
+2. Call the toUpperCase() method on the given string.
+3. Store the converted string in a variable.
+4. Print the resulting string.
+
+Example
+
+Input: java full stack developer
+
+Output: JAVA FULL STACK DEVELOPER
+
+Test Cases
+
+1. Input: hello
+   Output: HELLO
+
+2. Input: java
+   Output: JAVA
+
+3. Input: Hello World
+   Output: HELLO WORLD
+
+4. Input: Java Full Stack
+   Output: JAVA FULL STACK
+
+5. Input: programming123
+   Output: PROGRAMMING123
