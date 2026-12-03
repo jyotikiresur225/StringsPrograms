@@ -1,0 +1,43 @@
+TO LOWER CASE
+
+Question
+
+Write a Java program to convert a given string into lowercase.
+
+Explanation
+
+The toLowerCase() method in Java is used to convert all uppercase letters in a string into lowercase letters.
+
+In this program, the given string is converted into lowercase using the toLowerCase() method. The lowercase string is then displayed as output.
+
+For example, if the input is "JAVA PROGRAMMING", the output will be "java programming".
+
+Logic
+
+1. Declare and initialize a string.
+2. Call the toLowerCase() method on the given string.
+3. Store the converted string in a variable.
+4. Print the resulting string.
+
+Example
+
+Input: JAVA FULL STACK DEVELOPER
+
+Output: java full stack developer
+
+Test Cases
+
+1. Input: HELLO
+   Output: hello
+
+2. Input: JAVA
+   Output: java
+
+3. Input: Hello World
+   Output: hello world
+
+4. Input: Java Full Stack
+   Output: java full stack
+
+5. Input: PROGRAMMING123
+   Output: programming123
